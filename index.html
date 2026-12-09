@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>지구별 LAB 통합 관리</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F08A24">
+<!-- 이 저장소는 「설치용 앱 틀」만 맡아요. 실제 허브 화면은 같은 사이트의 /meal-tray/hub/ 이고, 아래 창(iframe)에 띄워요.
+     앱 구역(scope)이 /lab-hub/ 라서 정문 상황판 앱 구역(/meal-tray/)과 겹치지 않아요. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LAB 관리">
+<style>
+  html, body { margin: 0; height: 100%; background: #FFF7E8; overflow: hidden; }
+  #hub { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+  #inst { position: fixed; z-index: 2; left: 50%; bottom: 20px; transform: translateX(-50%); display: none; max-width: 92vw; background: #fff; border: 3px solid #F08A24; border-radius: 16px; padding: 14px 18px; font: 17px/1.5 sans-serif; color: #3A3330; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
+  #inst button { font: inherit; margin-left: 10px; padding: 6px 14px; border-radius: 10px; border: 2px solid #F08A24; background: #FFE1C2; cursor: pointer; }
+</style>
+</head>
+<body>
+<iframe id="hub" title="지구별 LAB 통합 관리" allow="clipboard-read; clipboard-write" referrerpolicy="no-referrer"></iframe>
+<div id="inst" role="dialog" aria-live="polite"><span id="instMsg"></span><button type="button" id="instClose">닫기</button></div>
+<script src="shell.js?v=20261209-1"></script>
+</body>
+</html>
